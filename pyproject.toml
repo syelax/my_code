@@ -163,5 +163,5 @@ dependencies = [
 ]
 
 [tool.uv.workspace]
-members = ["my_code"] # or whatever pattern is currently there
+members = ["my_code/src/*"] # or whatever pattern is currently there
 exclude = ["machine-learning-engineering-with-python-second-edition"]
